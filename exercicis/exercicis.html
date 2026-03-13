@@ -1,0 +1,12 @@
+<p>ex1</p>
+<button (click)="getJugadors()" >Jugadors</button>
+<form (ngSubmit)="" #formUsuario="ngForm">
+  <label>Nombre (ID del documento):</label>
+  <input type="text" name="nombre" [(ngModel)]="equipo.nombre" required>
+
+  <label>Edad:</label>
+  <input type="number" name="edad" [(ngModel)]="equipo.edad" required>
+
+  <button type="submit">Modificar</button>
+</form>
+
